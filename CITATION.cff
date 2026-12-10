@@ -1,8 +1,13 @@
 cff-version: 1.2.0
 title: "BLE wearable traffic integrity monitor (data and code)"
 message: "If you use this data or code, please cite the associated paper and this archive."
+type: software
 authors:
   - family-names: Bohyo
     given-names: Muhammad Ali
     affiliation: "Institute of Biomedical Engineering & Technology, Liaquat University of Medical & Health Sciences, Jamshoro, Pakistan"
+version: v1.0.0
+date-released: 2026-12-10
+doi: 10.5281/zenodo.25041747
+repository-code: "https://github.com/thinkali/ble-wearable-integrity-ids"
 license: MIT

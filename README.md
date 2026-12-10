@@ -1,5 +1,7 @@
 # BLE wearable traffic integrity monitor (data and code)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25041747.svg)](https://doi.org/10.5281/zenodo.25041747)
+
 Data and code for the manuscript *Lightweight, Real-Time Data Integrity Verification Framework for Wearable Health Devices via Adaptive LSTM-Based Anomaly Detection* (submitted to Scientific Reports).
 
 The study asks whether tampering with the Bluetooth Low Energy (BLE) link between a wearable and its phone can be spotted from packet metadata alone (length, direction, ATT opcode, ATT handle, timing), using one LSTM autoencoder per device trained on normal traffic only.
@@ -63,4 +65,8 @@ Code: MIT (see `LICENSE`). Data and result tables: CC BY 4.0 (see `LICENSE-DATA`
 
 ## Citation
 
-See `CITATION.cff`. Please also cite the archived release (DOI to be added once the repository is archived on Zenodo).
+See `CITATION.cff`. Please also cite the archived release:
+
+> Bohyo, M. A. (2026). *BLE wearable traffic integrity monitor (data and code)* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25041747
+
+The archive DOI is `10.5281/zenodo.25041747`. (It resolves once the Zenodo record is published; the deposit is reserved while the manuscript is under review.)
