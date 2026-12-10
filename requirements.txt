@@ -1,0 +1,7 @@
+numpy>=2.0
+pandas>=2.0
+scikit-learn>=1.5
+tensorflow>=2.16
+scipy
+matplotlib
+psutil
